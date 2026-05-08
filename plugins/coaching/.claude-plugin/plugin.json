@@ -1,0 +1,8 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "coaching",
+  "version": "1.0.0",
+  "description": "Liz Wiseman Multiplier/Diminisher leadership framework — diagnose leadership behaviours, identify accidental diminisher patterns, coach toward Multiplier leadership. Drawn from 'Multipliers: How the Best Leaders Make Everyone Smarter'.",
+  "keywords": ["leadership", "coaching", "multiplier", "diminisher", "wiseman", "feedback", "people-management"],
+  "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
+}

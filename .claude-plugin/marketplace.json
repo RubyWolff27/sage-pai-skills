@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sage-pai-skills",
+  "description": "Ruby Wolff's PAI skills — leadership coaching, life-OS patterns, sub-agent compositions",
+  "owner": {
+    "name": "Ruby Wolff",
+    "email": "rubywolff@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "coaching",
+      "description": "Liz Wiseman Multiplier/Diminisher leadership framework. Diagnose leadership behaviours, identify accidental diminisher patterns, coach toward Multiplier leadership.",
+      "author": {
+        "name": "Ruby Wolff"
+      },
+      "category": "productivity",
+      "source": "./plugins/coaching",
+      "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
+    }
+  ]
+}
