@@ -16,6 +16,22 @@
       "category": "productivity",
       "source": "./plugins/coaching",
       "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
+    },
+    {
+      "name": "five-min-friday",
+      "description": "Five-Minute Friday — weekly team note pattern for managers. Drafts a 250-350-word note with five locked sections (Note from Leader, Wins, Spotlight, Look-Ahead, FYI). Voice guide + anti-corporate templates.",
+      "author": {"name": "Ruby Wolff"},
+      "category": "productivity",
+      "source": "./plugins/five-min-friday",
+      "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
+    },
+    {
+      "name": "email-manager",
+      "description": "Daily email management — VIP scan, AI newsletter digest, archive batching. Morning/evening/Sunday workflows. Bring your own VIP list and Gmail OAuth.",
+      "author": {"name": "Ruby Wolff"},
+      "category": "productivity",
+      "source": "./plugins/email-manager",
+      "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
     }
   ]
 }
