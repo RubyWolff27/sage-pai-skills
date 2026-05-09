@@ -1,0 +1,6 @@
+{
+  "name": "email-manager",
+  "description": "Daily email management — VIP scan, AI newsletter digest, archive batching. Connects to Gmail via OAuth. Scan/digest/archive/summary/status workflows.",
+  "version": "0.1.0",
+  "keywords": ["email", "gmail", "inbox", "newsletter", "digest", "vip"]
+}
