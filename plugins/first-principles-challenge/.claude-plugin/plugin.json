@@ -1,0 +1,17 @@
+{
+  "name": "first-principles-challenge",
+  "description": "First-principles challenge: three prompts for pushing past incremental thinking. Test the assumptions, find a 10x approach, then turn it into one small measurable experiment.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ruby Wolff"
+  },
+  "keywords": [
+    "first-principles",
+    "10x",
+    "assumptions",
+    "challenge",
+    "experiment",
+    "strategy",
+    "decision-making"
+  ]
+}

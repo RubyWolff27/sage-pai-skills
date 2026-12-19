@@ -32,6 +32,14 @@
       "category": "productivity",
       "source": "./plugins/email-manager",
       "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
+    },
+    {
+      "name": "first-principles-challenge",
+      "description": "First-principles challenge: three prompts for pushing past incremental thinking. Test the assumptions, find a 10x approach, then turn it into one small measurable experiment.",
+      "author": {"name": "Ruby Wolff"},
+      "category": "productivity",
+      "source": "./plugins/first-principles-challenge",
+      "homepage": "https://github.com/RubyWolff27/sage-pai-skills"
     }
   ]
 }
