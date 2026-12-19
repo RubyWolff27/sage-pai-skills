@@ -14,7 +14,7 @@ In Claude Code (Mac, iPhone, web):
 ## Plugins
 
 - **coaching** — Liz Wiseman Multiplier/Diminisher leadership framework
-- **first-principles-challenge**: 10x challenge, assumption testing, and one small measurable experiment (`/plugins install first-principles-challenge`)
+- **first-principles-challenge**: assumption testing, 10x challenge, and one small measurable experiment (`/plugins install first-principles-challenge`)
 
 ## Why
 

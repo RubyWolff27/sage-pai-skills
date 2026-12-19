@@ -35,7 +35,7 @@
     },
     {
       "name": "first-principles-challenge",
-      "description": "First-principles challenge: three prompts for pushing past incremental thinking. The 10x challenge, challenge our assumptions, and turn thinking into one small measurable experiment.",
+      "description": "First-principles challenge: three prompts for pushing past incremental thinking. Test the assumptions, find a 10x approach, then turn it into one small measurable experiment.",
       "author": {"name": "Ruby Wolff"},
       "category": "productivity",
       "source": "./plugins/first-principles-challenge",
